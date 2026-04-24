@@ -8,7 +8,7 @@ To access specific sensors the uri would be */sensors/{sensorid}  <--- This is a
 To access the sensors reading the uri is */sensors/{sensorid}/read
 
 
-The way this server was bulit and ran was via netbeans 29 with tomcat 9 installed
+The way this server was built and ran was via netbeans 29 with tomcat 9 installed
 
 Some demo CURL commands:
 http://localhost:8080/Cousework2/api/v1/rooms/
